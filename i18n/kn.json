@@ -8,6 +8,7 @@
 	},
 	"maintenance": "ನಿರ್ವಹಣೆಯ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಚಲಾಯಿಸಿ",
 	"maintenance-generic-done": "ಮುಗಿಯಿತು",
+	"maintenance-generic-password": "ಪ್ರವೇಶಪದ",
 	"maintenance-attachLatest-output-done": "ಮುಗಿಯಿತು! $1 {{PLURAL:$1|ಪುಟವನ್ನು|ಪುಟಗಳನ್ನು}} ಸಂಸ್ಕರಿಸಲಾಗಿದೆ.",
 	"maintenance-checkBadRedirects-output-footer": "ಮುಗಿಯಿತು.",
 	"maintenance-error": "ದೋಷ: $1"
