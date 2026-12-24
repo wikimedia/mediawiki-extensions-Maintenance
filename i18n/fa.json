@@ -126,7 +126,7 @@
 	"maintenance-deleteBatch-option-r": "دلیل حذف:",
 	"maintenance-deleteBatch-output-done": "انجام شد.",
 	"maintenance-deleteRevision": "استفاده از این فرم برای بازبینی حذف تودهٔ صفحات. فقط یک عدد بازبینی در هر خط بگذارید",
-	"maintenance-deleteRevision-desc": "حذف بازبینی‌ها از پایگاه اطلاعاتی",
+	"maintenance-deleteRevision-desc": "حذف نسخه‌ها از پایگاه‌داده",
 	"maintenance-initEditCount-desc": "دوباره حساب کردن ویرایش حساب‌های کاربران",
 	"maintenance-initSiteStats": "استفاده از این فرم برای محاسبهٔ دوبارهٔ آمارهای سایت، تعیین اینکه اگر می‌خواهید بازدیدهای صفحه را به خوبی دوباره حساب کنید",
 	"maintenance-initSiteStats-desc": "دوباره حساب کردن آمارهای سایت",
